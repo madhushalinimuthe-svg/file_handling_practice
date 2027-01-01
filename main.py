@@ -1,7 +1,8 @@
 with open("practice.txt","w") as file:
     file.write("I am an engineering 1st student\n")
     file.write("my name is MUTHE MADHUSHALINI\n")
-    file.write("my aim to participate in GSOC 2027\n")
+    file.write("my aim is to participate in GSOC 2027\n")
+    file.write("I WILL DO IT")
 print("file created")
 print("\nReading student details:")
 with open("practice.txt","r") as file:
